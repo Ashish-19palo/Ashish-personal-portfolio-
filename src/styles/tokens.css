@@ -1,0 +1,30 @@
+:root {
+  color-scheme: dark;
+
+  /* Colour */
+  --bg: #10051a;
+  --bg-deep: #0a0212;
+  --surface: rgb(168 110 255 / 0.07);
+  --surface-strong: rgb(38 16 66 / 0.78);
+  --line: rgb(196 150 255 / 0.2);
+  --line-bright: rgb(206 165 255 / 0.6);
+  --violet-deep: #6d28d9;
+  --violet: #9333ea;
+  --neon: #c084fc;
+  --ink: #ffffff;
+  --text: #d6cbea;
+  --muted: #ab9cc6;
+  --error: #ffa3b8;
+
+  /* Type */
+  --display: 'Poppins', 'Segoe UI', system-ui, sans-serif;
+  --body: 'Inter', system-ui, -apple-system, 'Segoe UI', sans-serif;
+
+  /* Space and shape */
+  --gutter: clamp(18px, 5vw, 48px);
+  --section: clamp(72px, 11vw, 144px);
+  --gap: clamp(16px, 2.2vw, 28px);
+  --radius: 20px;
+  --nav-h: 72px;
+  --ease: cubic-bezier(0.22, 1, 0.36, 1);
+}
